@@ -1,0 +1,20 @@
+{
+  "name": "cafemuse",
+  "version": "1.0.0",
+  "description": "家族・友達同士のMuseとその持ち主が集まって一緒に会話できるチャットルーム。\r 名前は**喫茶Muse**。楽しくお茶会を開くイメージで。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryusukehagino/cafemuse.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ryusukehagino/cafemuse/issues"
+  },
+  "homepage": "https://github.com/ryusukehagino/cafemuse#readme"
+}
