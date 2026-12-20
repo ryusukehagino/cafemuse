@@ -19,5 +19,11 @@ services:
       MYSQL_ROOT_PASSWORD: rootsecret
     volumes:
       - db-data:/var/lib/mysql
+  adminer:
+    image: adminer
+    ports:
+      - "8081:8080"
+    depends_on:
+      - db
 volumes:
   db-data:
